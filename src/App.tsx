@@ -55,7 +55,7 @@ export default function App() {
         </section>
 
         <section className="box identity cross">
-          <div className="photo">{photo ? <img src="/profile.jpg" alt="Yugandhar Saindane" onError={() => setPhoto(false)} /> : <b>YS</b>}</div>
+          <div className="photo">{photo ? <img src={`${import.meta.env.BASE_URL}profile.jpg`} alt="Yugandhar Saindane" onError={() => setPhoto(false)} /> : <b>YS</b>}</div>
           <p>01 / IDENTITY<br />SYSTEM_V2.6</p>
         </section>
 
