@@ -51,7 +51,7 @@ export default function App() {
         <section className="box hero cross">
           <h1>BUILDING DATA SYSTEMS<br />&amp; INTELLIGENT PIPELINES</h1>
           <p>DATA SCIENCE &amp; PYTHON DEVELOPER • BASED IN PUNE</p>
-          <div><a className="bracket" href="#projects">VIEW SELECTED WORK ↓</a><span>18.5204° N / 73.8567° E</span></div>
+          <div><a className="bracket" href="#projects">VIEW SELECTED WORK ↓</a><a className="bracket" href={`${import.meta.env.BASE_URL}resume.pdf`} download="YugandharResumeVersion200.pdf">DOWNLOAD RESUME ↓</a><span>18.5204° N / 73.8567° E</span></div>
         </section>
 
         <section className="box identity cross">
@@ -67,10 +67,10 @@ export default function App() {
         </div>
 
         <div className="box stats">
-          <b>{showGpa ? "GPA 9.00 [TY]" : "ACADEMICS"}</b>
-          <svg viewBox="0 0 120 50" role="img" aria-label="Academic performance: 10.00, 9.15, 9.00">
-            <path d="M10 8L60 34L110 39" fill="none" stroke="#000" />
-            {[[10, 8], [60, 34], [110, 39]].map(([x, y]) => <circle key={x} cx={x} cy={y} r="3" />)}
+          <b>{showGpa ? "GPA 9.20 [TE]" : "ACADEMICS"}</b>
+          <svg viewBox="0 0 120 50" role="img" aria-label="Academic performance: FE 10.00, SE 9.15, TE 9.20">
+            <path d="M10 8L60 34L110 33" fill="none" stroke="#000" />
+            {[[10, 8], [60, 34], [110, 33]].map(([x, y]) => <circle key={x} cx={x} cy={y} r="3" />)}
           </svg>
           <button className="toggle" aria-pressed={showGpa} aria-label="Show latest GPA" onClick={() => setShowGpa(!showGpa)}><i /></button>
         </div>

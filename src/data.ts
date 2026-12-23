@@ -20,7 +20,7 @@ export const experience = [
     "Built a real-time admin dashboard, reducing menu update latency by 40%."] },
 ];
 export const education = [
-  { role: "B.E. Computer Engineering (Honours in Data Science)", org: "TSSM's BSCOER, SPPU, Pune", when: "Aug 2023 – Jul 2027", points: ["Academic performance: 10.00 (FY), 9.15 (SY), 9.00 (TY)"] },
+  { role: "B.E. Computer Engineering (Honours in Data Science)", org: "TSSM's BSCOER, SPPU, Pune", when: "Aug 2023 – Jul 2027", points: ["Academic performance: 10.00 (FE), 9.15 (SE), 9.20 (TE) (BE-JULY2027)"] },
   { role: "Higher Secondary Certificate", org: "Fergusson College, Pune", when: "Jun 2021 – May 2023", points: ["HSC: 81%. MHT-CET: 85 percentile"] },
 ];
 export const skills: [string, string][] = [
