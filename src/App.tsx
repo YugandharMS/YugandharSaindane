@@ -51,7 +51,7 @@ export default function App() {
         <section className="box hero cross">
           <h1>BUILDING DATA SYSTEMS<br />&amp; INTELLIGENT PIPELINES</h1>
           <p>DATA SCIENCE &amp; PYTHON DEVELOPER • BASED IN PUNE</p>
-          <div><a className="bracket" href="#projects">VIEW SELECTED WORK ↓</a><a className="bracket" href={`${import.meta.env.BASE_URL}resume.pdf`} download="YugandharResumeVersion200.pdf">DOWNLOAD RESUME ↓</a><span>18°31'13.4"N+73°51'24.1"E</span></div>
+          <div><a className="bracket" href="#projects">VIEW SELECTED WORK ↓</a><a className="bracket" href={`${import.meta.env.BASE_URL}resume.pdf`} download="YugandharResumeVersion200.pdf">DOWNLOAD RESUME ↓</a><span>Pune, Maharashtra, India</span></div>
         </section>
 
         <section className="box identity cross">
