@@ -14,7 +14,7 @@ function Card({ p, n, className = "" }: { p: Project; n: number; className?: str
     <a className={`box card ${className}`} href={p.url} target="_blank" rel="noreferrer">
       <header><b>PROJECT 0{n}: {p.title.toUpperCase()}</b><span>• [0{n}/04]</span></header>
       <div className="frame">{p.art === "plan"
-        ? <img className="project-image" src={`${import.meta.env.BASE_URL}Brain.png.jpeg`} alt="3D Mind brain MRI model" />
+        ? <img className="project-image" src={`${import.meta.env.BASE_URL}Brain.png`} alt="3D Mind brain MRI model" />
         : <Art kind={p.art} />}</div>
       <p className="summary">{p.summary}</p>
       <footer><span>{p.tags}</span><span>{p.link} ↗</span></footer>
